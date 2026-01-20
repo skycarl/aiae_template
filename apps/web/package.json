@@ -1,0 +1,26 @@
+{
+  "name": "web",
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "lint": "eslint src --ext .ts,.vue,.astro",
+    "format": "prettier --write \"src/**/*.{vue,ts,astro}\""
+  },
+  "dependencies": {
+    "@astrojs/vue": "^4.5.0",
+    "astro": "^4.16.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.31.0",
+    "prettier": "^3.4.0",
+    "prettier-plugin-astro": "^0.14.0",
+    "typescript": "^5.7.0"
+  }
+}
